@@ -1,0 +1,91 @@
+{
+  "totalCalls" : 9,
+  "totalFailures" : 2,
+  "totalExecutionMs" : 446.9343,
+  "methods" : [ {
+    "methodSignature" : "VisualizationService.generatePcaCharts",
+    "operationName" : "PCA Gorsellestirme",
+    "callCount" : 1,
+    "successCount" : 1,
+    "failureCount" : 0,
+    "totalMs" : 385.489,
+    "minMs" : 385.489,
+    "maxMs" : 385.489,
+    "avgMs" : 385.489,
+    "lastMemoryDeltaKb" : -10973,
+    "lastErrorMessage" : null
+  }, {
+    "methodSignature" : "VisualizationService.generatePerformanceChart",
+    "operationName" : "AOP Metrik Gorsellestirme",
+    "callCount" : 1,
+    "successCount" : 1,
+    "failureCount" : 0,
+    "totalMs" : 26.4425,
+    "minMs" : 26.4425,
+    "maxMs" : 26.4425,
+    "avgMs" : 26.4425,
+    "lastMemoryDeltaKb" : 5591,
+    "lastErrorMessage" : null
+  }, {
+    "methodSignature" : "DataPreprocessingService.inspectDataset",
+    "operationName" : "Veri Seti Profilleme",
+    "callCount" : 1,
+    "successCount" : 1,
+    "failureCount" : 0,
+    "totalMs" : 24.221,
+    "minMs" : 24.221,
+    "maxMs" : 24.221,
+    "avgMs" : 24.221,
+    "lastMemoryDeltaKb" : 0,
+    "lastErrorMessage" : null
+  }, {
+    "methodSignature" : "PcaAnalysisService.applyPca",
+    "operationName" : "PCA Ozdeger Ayristirma",
+    "callCount" : 3,
+    "successCount" : 1,
+    "failureCount" : 2,
+    "totalMs" : 7.3488,
+    "minMs" : 0.5668,
+    "maxMs" : 5.5755,
+    "avgMs" : 2.4496,
+    "lastMemoryDeltaKb" : 0,
+    "lastErrorMessage" : "DataValidationException: Matris [0,1] konumunda NaN veya Infinity degeri bulundu."
+  }, {
+    "methodSignature" : "DataLoaderService.loadDataset",
+    "operationName" : "CSV Veri Yukleme",
+    "callCount" : 1,
+    "successCount" : 1,
+    "failureCount" : 0,
+    "totalMs" : 2.9674,
+    "minMs" : 2.9674,
+    "maxMs" : 2.9674,
+    "avgMs" : 2.9674,
+    "lastMemoryDeltaKb" : 0,
+    "lastErrorMessage" : null
+  }, {
+    "methodSignature" : "DataPreprocessingService.cleanMissingValues",
+    "operationName" : "On Isleme ve Temizleme",
+    "callCount" : 1,
+    "successCount" : 1,
+    "failureCount" : 0,
+    "totalMs" : 0.2631,
+    "minMs" : 0.2631,
+    "maxMs" : 0.2631,
+    "avgMs" : 0.2631,
+    "lastMemoryDeltaKb" : 0,
+    "lastErrorMessage" : null
+  }, {
+    "methodSignature" : "DataPreprocessingService.standardize",
+    "operationName" : "Z-Skor Standardizasyon",
+    "callCount" : 1,
+    "successCount" : 1,
+    "failureCount" : 0,
+    "totalMs" : 0.2025,
+    "minMs" : 0.2025,
+    "maxMs" : 0.2025,
+    "avgMs" : 0.2025,
+    "lastMemoryDeltaKb" : 2048,
+    "lastErrorMessage" : null
+  } ],
+  "recordedErrors" : [ "PcaAnalysisService.applyPca -> DataValidationException: Bilesen sayisi (nComponents=10) 1 ile 4 arasinda olmalidir.", "PcaAnalysisService.applyPca -> DataValidationException: Matris [0,1] konumunda NaN veya Infinity degeri bulundu." ]
+}

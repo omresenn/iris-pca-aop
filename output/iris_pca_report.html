@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Iris PCA &amp; Spring AOP Analiz Raporu</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; margin: 32px auto; max-width: 1120px; color: #1f2937; line-height: 1.5; }
+        h1, h2 { color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 6px; }
+        table { border-collapse: collapse; width: 100%; margin: 16px 0 28px 0; font-size: 14px; }
+        th, td { border: 1px solid #cbd5e1; padding: 8px 12px; text-align: left; }
+        th { background: #f1f5f9; font-weight: 600; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .card { border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px; background: #fff; }
+        img { max-width: 100%; height: auto; border-radius: 4px; }
+        .kpi { display: flex; gap: 16px; margin-bottom: 24px; }
+        .kpi-box { flex: 1; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px; }
+        .kpi-val { font-size: 22px; font-weight: 700; color: #2563eb; }
+    </style>
+</head>
+<body>
+    <h1>Iris Veri Seti PCA &amp; Spring AOP Performans Raporu</h1>
+    <div class="kpi">
+<div class="kpi-box"><div>Toplam Gozlem</div><div class="kpi-val">150</div></div><div class="kpi-box"><div>Ozellik / Sinif</div><div class="kpi-val">4 / 3</div></div><div class="kpi-box"><div>PC1+PC2 Aciklanan Varyans</div><div class="kpi-val">95.80%</div></div><div class="kpi-box"><div>AOP Metod Cagrisi / Hata</div><div class="kpi-val">9 / 2</div></div></div><h2>1. Veri Seti Tanimlayici Istatistikleri</h2><table><tr><th>Ozellik</th><th>Min</th><th>Max</th><th>Ortalama</th><th>Std. Sapma</th><th>Medyan</th></tr><tr><td>sepal_length</td><td>4.300</td><td>7.900</td><td>5.843</td><td>0.828</td><td>5.800</td></tr><tr><td>sepal_width</td><td>2.000</td><td>4.400</td><td>3.054</td><td>0.434</td><td>3.000</td></tr><tr><td>petal_length</td><td>1.000</td><td>6.900</td><td>3.759</td><td>1.764</td><td>4.350</td></tr><tr><td>petal_width</td><td>0.100</td><td>2.500</td><td>1.199</td><td>0.763</td><td>1.300</td></tr></table><h2>2. PCA Ozdegerler ve Aciklanan Varyans</h2><table><tr><th>Bilesen</th><th>Ozdeger (Lambda)</th><th>Bireysel Varyans (%)</th><th>Kumulatif Varyans (%)</th></tr><tr><td>PC1</td><td>2.9108</td><td>72.77%</td><td>72.77%</td></tr><tr><td>PC2</td><td>0.9212</td><td>23.03%</td><td>95.80%</td></tr><tr><td>PC3</td><td>0.1474</td><td>3.68%</td><td>99.48%</td></tr><tr><td>PC4</td><td>0.0206</td><td>0.52%</td><td>100.00%</td></tr></table><h2>3. AOP Performans Metrikleri</h2><table><tr><th>Islem</th><th>Metod</th><th>Cagri</th><th>Basari</th><th>Hata</th><th>Ortalama (ms)</th><th>Toplam (ms)</th></tr><tr><td>PCA Gorsellestirme</td><td><code>VisualizationService.generatePcaCharts</code></td><td>1</td><td>1</td><td>0</td><td>385.489</td><td>385.489</td></tr><tr><td>AOP Metrik Gorsellestirme</td><td><code>VisualizationService.generatePerformanceChart</code></td><td>1</td><td>1</td><td>0</td><td>26.443</td><td>26.443</td></tr><tr><td>Veri Seti Profilleme</td><td><code>DataPreprocessingService.inspectDataset</code></td><td>1</td><td>1</td><td>0</td><td>24.221</td><td>24.221</td></tr><tr><td>PCA Ozdeger Ayristirma</td><td><code>PcaAnalysisService.applyPca</code></td><td>3</td><td>1</td><td>2</td><td>2.450</td><td>7.349</td></tr><tr><td>CSV Veri Yukleme</td><td><code>DataLoaderService.loadDataset</code></td><td>1</td><td>1</td><td>0</td><td>2.967</td><td>2.967</td></tr><tr><td>On Isleme ve Temizleme</td><td><code>DataPreprocessingService.cleanMissingValues</code></td><td>1</td><td>1</td><td>0</td><td>0.263</td><td>0.263</td></tr><tr><td>Z-Skor Standardizasyon</td><td><code>DataPreprocessingService.standardize</code></td><td>1</td><td>1</td><td>0</td><td>0.203</td><td>0.203</td></tr></table>
+<h2>4. Gorsellestirmeler</h2>
+<div class="grid">
+    <div class="card"><img src="charts/01_pca_scatter_2d.png" alt="2B PCA Scatter"></div>
+    <div class="card"><img src="charts/02_scree_explained_variance.png" alt="Scree Plot"></div>
+    <div class="card"><img src="charts/03_feature_loadings.png" alt="Feature Loadings"></div>
+    <div class="card"><img src="charts/04_aop_performance_chart.png" alt="AOP Performance"></div>
+</div>
+</body></html>

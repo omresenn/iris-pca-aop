@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: iris-pca-aop
+  main:
+    banner-mode: off
+  aop:
+    proxy-target-class: true
+
+iris:
+  dataset:
+    path: data/iris.csv
+  pca:
+    n-components: 2
+    standardize: true
+  output:
+    dir: output

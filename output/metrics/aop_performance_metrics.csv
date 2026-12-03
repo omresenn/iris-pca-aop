@@ -1,0 +1,8 @@
+method,operation,calls,success,failures,total_ms,min_ms,max_ms,avg_ms,last_mem_delta_kb
+VisualizationService.generatePcaCharts,PCA Gorsellestirme,1,1,0,385.4890,385.4890,385.4890,385.4890,-10973
+VisualizationService.generatePerformanceChart,AOP Metrik Gorsellestirme,1,1,0,26.4425,26.4425,26.4425,26.4425,5591
+DataPreprocessingService.inspectDataset,Veri Seti Profilleme,1,1,0,24.2210,24.2210,24.2210,24.2210,0
+PcaAnalysisService.applyPca,PCA Ozdeger Ayristirma,3,1,2,7.3488,0.5668,5.5755,2.4496,0
+DataLoaderService.loadDataset,CSV Veri Yukleme,1,1,0,2.9674,2.9674,2.9674,2.9674,0
+DataPreprocessingService.cleanMissingValues,On Isleme ve Temizleme,1,1,0,0.2631,0.2631,0.2631,0.2631,0
+DataPreprocessingService.standardize,Z-Skor Standardizasyon,1,1,0,0.2025,0.2025,0.2025,0.2025,2048
